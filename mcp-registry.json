@@ -1,0 +1,24 @@
+{
+  "name": "io.github.nixengine/guardrail-mcp",
+  "description": "Native C++26 MDL Prompt Noise-Gate, Out-of-Model SQLite WAL Budget Circuit Breaker & Dual-Hash (SHA-256 + BLAKE3) WORM Receipt Ledger.",
+  "version": "1.0.0",
+  "protocolVersion": "2025-11-25",
+  "packages": [
+    {
+      "registry_name": "npm",
+      "name": "@zeropx/guardrail-mcp",
+      "version": "1.0.0",
+      "runtime": "node"
+    }
+  ],
+  "tools": [
+    "zeropx_noise_gate",
+    "zeropx_budget_breaker",
+    "zeropx_audit_receipt",
+    "zeropx_verify_ledger",
+    "zeropx_file_attest",
+    "zeropx_ifes_microstate",
+    "zeropx_license_status",
+    "zeropx_export_ledger"
+  ]
+}

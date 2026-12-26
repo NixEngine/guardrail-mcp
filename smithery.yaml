@@ -1,0 +1,21 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      zeropxLicenseKey:
+        type: string
+        description: "Optional offline ZPX1 ECDSA-P256 license key for PRO (1M/day) or ENTERPRISE (100M/day). Free tier (500/day) works with empty key."
+        default: ""
+      dataDir:
+        type: string
+        description: "Optional local directory for SQLite WAL Dual-Hash WORM ledger."
+        default: ""
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: config.dataDir
+        ? ["-y", "@zeropx/guardrail-mcp", "--data-dir", config.dataDir, "--mcp"]
+        : ["-y", "@zeropx/guardrail-mcp", "--mcp"],
+      env: config.zeropxLicenseKey ? { ZEROPX_LICENSE_KEY: config.zeropxLicenseKey } : {}
+    })

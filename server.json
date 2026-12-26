@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.nixengine/guardrail-mcp",
+  "title": "ZeroPx Guardrail MCP (FinOps, Circuit-Breaker & WORM Audit)",
+  "description": "Offline prompt noise gate, atomic SQLite budget circuit-breaker, and dual-hash WORM ledger.",
+  "version": "1.0.0",
+  "websiteUrl": "https://github.com/NixEngine/guardrail-mcp",
+  "repository": {
+    "url": "https://github.com/NixEngine/guardrail-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@zeropx/guardrail-mcp",
+      "version": "1.0.0",
+      "fileSha256": "7e2b6a4ac0b4df211d4bbfd56d12dcb31a45d48d2505470158c2912f4d83bf16",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ZEROPX_LICENSE_KEY",
+          "description": "Optional ZPX1 ECDSA-P256 license key unlocking 1,000,000 PRO daily calls.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

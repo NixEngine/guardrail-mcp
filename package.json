@@ -1,0 +1,47 @@
+{
+  "name": "@zeropx/guardrail-mcp",
+  "version": "1.0.0",
+  "description": "Deterministic C++26 Prompt Noise-Gate, Out-of-Model Session Budget Circuit Breaker & Dual-Hash WORM Receipt Ledger MCP Server (2025-11-25)",
+  "license": "MIT",
+  "author": "ZeroPx Sovereign Systems <commercial@zeropx.ai>",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "bin": {
+    "zeropx-guardrail-mcp": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "index.js",
+    "index.d.ts",
+    "smithery.yaml",
+    "glama.json",
+    "mcp-registry.json",
+    "README.md",
+    "LICENSE",
+    "AI_PROVENANCE_POLICY.md"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "guardrail",
+    "finops",
+    "circuit-breaker",
+    "worm-ledger",
+    "blake3",
+    "claude-desktop",
+    "cursor",
+    "antigravity"
+  ],
+  "mcpName": "io.github.nixengine/guardrail-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NixEngine/guardrail-mcp.git"
+  },
+  "homepage": "https://github.com/NixEngine/guardrail-mcp#readme",
+  "scripts": {
+    "test": "node --test"
+  }
+}

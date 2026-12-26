@@ -1,0 +1,17 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "zeropx-guardrail-mcp",
+  "version": "1.0.0",
+  "maintainers": [
+    {
+      "name": "ZeroPx Sovereign Systems",
+      "email": "commercial@zeropx.ai"
+    }
+  ],
+  "pricing": {
+    "freeTier": "500 local calls/day",
+    "proTierUsd": 39,
+    "perpetualProUsd": 149,
+    "enterpriseUsd": 490
+  }
+}
